@@ -30,14 +30,11 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 | BT1SFT1 | BSc Software Engineering |
 | BB1DSC1 | BSc Data Science |
 | BB1BMI1 | BSc Business Management and Information Technology |
+  
 
-*To be replaced by students own screen shot*   
+![Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app211-enrollments/testing-screenshot.jpg)    
 
-![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage1.jpg)    
-
-*To be replaced by a link to the students own text file*  
-
-[Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests01.txt)
+[Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app211-enrollments/Tests01.txt)
 
 ## New Requirements
 1. A new class called Module
@@ -60,14 +57,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 ### Student Testing
 
-*To be replaced by students own screen shot including the students own details*   
-
-![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage2.jpg)    
-
-*To be replaced by links to the students own text files*        
-
-[Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
-[Tests Stage 2](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
+[Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app211-enrollments/Tests02.txt)
 
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
