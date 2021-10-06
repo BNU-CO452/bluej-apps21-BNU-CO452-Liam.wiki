@@ -59,6 +59,8 @@ Text file - [Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-
 
 Text file -  [Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app211-enrollments/Tests02.txt)
 
+![Screenshot 2](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app211-enrollments/testing-screenshot3.jpg)
+
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
 
