@@ -34,7 +34,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 ![Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app211-enrollments/testing-screenshot.jpg)    
 
-[Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app211-enrollments/Tests01.txt)
+Text file - [Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app211-enrollments/Tests01.txt)
 
 ## New Requirements
 1. A new class called Module
@@ -57,7 +57,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 ### Student Testing
 
-[Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app211-enrollments/Tests02.txt)
+Text file -  [Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app211-enrollments/Tests02.txt)
 
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
