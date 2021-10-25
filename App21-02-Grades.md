@@ -38,8 +38,8 @@ Marks are always whole numbers and they can be converted into grades using the f
 * Marks 70 - 100 = A
 
 ## Advanced Requirements
-1. Add a list of students to the course class.
-2. Print out an enrolment list for a course.
+1. Add a list of students to the course class. - DONE
+2. Print out an enrolment list for a course. - DONE
 
 ## Design
 *To be replaced by the student*
