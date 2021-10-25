@@ -91,8 +91,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
+1. Improvement - an error message is displayed when attempting to print a student's course info, if they have not enrolled.
+2. Improvement - when printing modules for a student, checks are performed to see if a student is enrolled on a course first.
+3. Improvement - when printing modules for a course, if no modules have been added, an error message is displayed.
+4. Improvement - when printing student transcript, if no marks have been added, an error message is displayed.
 5. Feature/Improvement/Limitation
