@@ -82,7 +82,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 <em>To be Added by the student</em>
 
 1. Feature - Added a method to sell all available stock
-2. Feature/Improvement/Limitation
+2. Limitation - If a product is already on the stock list, it cannot be added again
 3. Feature/Improvement/Limitation
 4. Feature/Improvement/Limitation
 5. Feature/Improvement/Limitation
