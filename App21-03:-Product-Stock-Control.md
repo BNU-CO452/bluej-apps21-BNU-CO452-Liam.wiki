@@ -31,7 +31,7 @@ Personalise the products the product list so that it is unique to you, and chang
 Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
 
 ## Advanced Requirements
-Add a feature so that it possible to automatically re-stock all those products that have fallen below a fixed minimum stock level.  
+Add a feature so that it possible to automatically re-stock all those products that have fallen below a fixed minimum stock level. - yes 
 
 ## Testing
 ### Stage 1: Testing Product
