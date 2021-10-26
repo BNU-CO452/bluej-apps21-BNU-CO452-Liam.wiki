@@ -18,7 +18,7 @@ The application must simulate the following features
 1. **Demo** Adding 10 new products to the stock list. - **yes**
 2. **Remove** a product from the stock list based on ID - **yes**
 3. **Print** a list of products based on part of the product name - **yes**
-4. **Print** a list of products whose stock levels are low - **yes
+4. **Print** a list of products whose stock levels are low - **yes**
 5. **Demo** buying different quantities of 10 products - **yes**
 6. **Demo** selling different quantities of 10 products - **yes**
 
@@ -31,7 +31,7 @@ Personalise the products the product list so that it is unique to you, and chang
 Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
 
 ## Advanced Requirements
-Add a feature so that it possible to automatically re-stock all those products that have fallen below a fixed minimum stock level. - yes 
+Add a feature so that it possible to automatically re-stock all those products that have fallen below a fixed minimum stock level. **added** 
 
 ## Testing
 ### Stage 1: Testing Product
