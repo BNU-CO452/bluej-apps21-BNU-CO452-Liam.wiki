@@ -68,8 +68,6 @@ Test stage 3 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-<em>To be added by the student</em>
-
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app213-products/testing01.txt)     
 [A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app213-products/testing02.txt)     
 [A Link to the Terminal Window Printout of Tests Stage 3](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app213-products/testing03.txt)    
@@ -77,10 +75,8 @@ Test stage 3 of your app by:-
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
-
 1. Feature - Added a method to sell all available stock.
 2. Limitation - If a product is already on the stock list, it cannot be added again.
 3. Feature - verbose display when selling items.
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+4. Feature - could show the total number of items in stock.
+5. Feature - could add a price to each item.
