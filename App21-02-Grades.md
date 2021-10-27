@@ -42,7 +42,6 @@ Marks are always whole numbers and they can be converted into grades using the f
 2. Print out an enrolment list for a course. - DONE
 
 ## Design
-*To be replaced by the student*
 
 ![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app212-grades/Screenshot.png)
 
@@ -89,7 +88,6 @@ The text file should be stored in the repository, and a link to that file added 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
 
 1. Improvement - an error message is displayed when attempting to print a student's course info, if they have not enrolled.
 2. Improvement - when printing modules for a student, checks are performed to see if a student is enrolled on a course first.
