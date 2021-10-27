@@ -77,8 +77,6 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
-<em>To be added by the student</em>
-
 [Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app212-grades/Testing-1.txt)     
 [Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app212-grades/testing02.txt)
 
@@ -93,4 +91,4 @@ A list of 5 possible limitations of its functionality or improvements that could
 2. Improvement - when printing modules for a student, checks are performed to see if a student is enrolled on a course first.
 3. Improvement - when printing modules for a course, if no modules have been added, an error message is displayed.
 4. Improvement - when printing student transcript, if no marks have been added, an error message is displayed.
-5. Feature/Improvement/Limitation
+5. Feature - could add a feature to show the average mark for a particular module.
