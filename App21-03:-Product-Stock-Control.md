@@ -49,7 +49,7 @@ Test your app by:-
 11. Print the details of the stock list
 
 *to be replaced by the student*
-![Product Tests](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/app213-tests.jpg)
+![Product Tests](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app213-products/Screenshot%202021-10-26%20at%2019.20.27.png)
 
 *this image should be replaced by a screen shot taken by the student*
 ### Stage 2: Testing Stock List
@@ -72,9 +72,9 @@ Test stage 3 of your app by:-
 
 <em>To be added by the student</em>
 
-[A Link to the Terminal Window Printout of Tests Stage 1]()     
-[A Link to the Terminal Window Printout of Tests Stage 2]()     
-[A Link to the Terminal Window Printout of Tests Stage 3]()    
+[A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app213-products/testing01.txt)     
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app213-products/testing02.txt)     
+[A Link to the Terminal Window Printout of Tests Stage 3](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app213-products/testing03.txt)    
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
