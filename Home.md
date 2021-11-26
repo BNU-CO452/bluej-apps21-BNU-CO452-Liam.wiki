@@ -1,7 +1,7 @@
 # Student Name: Liam Smith
-## Student ID: {22011764}
+## Student ID: 22011764
 
-## Course: {Cyber Security}
+## Course: Cyber Security
 A paragraph of your interests in computing and why you enrolled in your course
 
 ## CO452 Lesson : {Tue 09:00 Nick}
