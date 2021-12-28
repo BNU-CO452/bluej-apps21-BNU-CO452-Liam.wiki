@@ -75,3 +75,6 @@ These walkthroughs should include*
 
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
+Extension: could have leaderboards that display player name and score.
+Improvement: could add a 2-D map.
+Improvement: could add ability to save progress.
