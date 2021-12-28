@@ -18,7 +18,7 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
 For this purpose you game should contain a minimum of 8 locations.  
 The game prototype must include the following new features:-
-1. Add a Player object with status including 3 attributes such as inventory, health and a score.
+1. Add a Player object with status including 3 attributes such as inventory, health, armour and a score.
 2. A set of Items that the player can pick up and use (minimum of 4)
 3. A Map object that contains a set of at least 8 interconnected locations
 4. An increased set of recognised commands (minimum of 2 additional commands)
@@ -75,6 +75,7 @@ These walkthroughs should include*
 
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
-Extension: could have leaderboards that display player name and score.
-Improvement: could add a 2-D map.
-Improvement: could add ability to save progress.
+
+1. Extension: could have leaderboards that display player name and score.
+2. Improvement: could add a 2-D map.
+3. Improvement: could add ability to save progress.
