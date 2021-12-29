@@ -76,7 +76,8 @@ These walkthroughs should include*
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
 
-1. Extension: could have leaderboards that display player name and score.
-2. Improvement: could add a 2-D map.
+1. Extension: could have a leaderboard that displays player name and score.
+2. Improvement: could put items in random places each time the game is played.
 3. Improvement: could add ability to save progress.
 4. Extension: could add a choice to select difficulty.
+5. Extension: could add additional levels.
