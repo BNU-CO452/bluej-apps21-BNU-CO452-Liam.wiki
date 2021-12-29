@@ -79,3 +79,4 @@ These walkthroughs should include*
 1. Extension: could have leaderboards that display player name and score.
 2. Improvement: could add a 2-D map.
 3. Improvement: could add ability to save progress.
+4. Extension: could add a choice to select difficulty.
