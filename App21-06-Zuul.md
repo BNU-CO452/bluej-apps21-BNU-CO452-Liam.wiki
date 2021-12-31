@@ -4,14 +4,6 @@
 ## Description (10 Marks)
 In this game, the player must escape the area before they die. There are various items needed to be picked up, and used to progress through each section. The player has health that can be affected by events in the game. The players score is based on the locations reached, health remaining and time taken to escape.
 
-This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
-  
-* [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)     
-* [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)      
-* [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
-* [GitHub Repository](https://github.com/tvall43/open-adventure)   
-* [Play the Game](https://grack.com/demos/adventure/)
-
 ## User Requirements (10 Marks)
 *The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
 
