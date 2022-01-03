@@ -40,7 +40,6 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 *The student should include a more detailed Class Diagram *
 
 ## Black Box Testing (20 marks for 20 Black Box Tests)
-*Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 | North from Hospital Ward  | "go north" from Hospital Ward | Enter Hallway | As expected | |    
@@ -61,8 +60,8 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 16 | Show Player Status | "status" from anywhere | status displayed | As expected | |    
 | 17 | Use fire extinguisher | "use fire extinguisher" from Stairs | Roof safe message | As expected | |    
 | 18 | Use torch | "use torch" from alley | Items in area now visible | As expected | |    
-| 19 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 20 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 19 | use key | "use key" from Waiting Room | reception open message | As expected | |    
+| 20 | Incorrect keypad code | "use keypad, xxx" from Waiting Room | Incorrect message | As expected | |    
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
