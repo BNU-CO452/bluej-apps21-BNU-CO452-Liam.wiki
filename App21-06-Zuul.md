@@ -2,7 +2,7 @@
 *[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
 ## Description (10 Marks)
-In this game, the player must escape the area before they die. There are various items needed to be picked up, and used to progress through each section. The player has health that can be affected by events in the game. The players score is based on the locations reached, health remaining and if they escaped.
+In this game (Gas Escape), the player must escape the area before they die. There are various items needed to be picked up, and used to progress through each section. The player has health that can be affected by events in the game. The players score is based on the locations reached, health remaining and if they escaped.
 
 ## User Requirements (10 Marks)
 
