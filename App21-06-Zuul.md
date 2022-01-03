@@ -57,10 +57,10 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 12 | Remove gasmask | "remove gasmask" from Laboratory | item removed message | As expected | |    
 | 13 | Remove gasmask already removed | "remove gasmask" from Laboratory | not equipped message | As expected | |    
 | 14 | Remove item not equipped | "remove xxx" from anywhere | not equipped message | As expected | |    
-| 15 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 16 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 17 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 18 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 15 | Use medkit | "use medkit" from Operating Theatre | health restored message | As expected | |    
+| 16 | Show Player Status | "status" from anywhere | status displayed | As expected | |    
+| 17 | Use fire extinguisher | "use fire extinguisher" from Stairs | Roof safe message | As expected | |    
+| 18 | Use torch | "use torch" from alley | Items in area now visible | As expected | |    
 | 19 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 | 20 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthroughs (Testing 40% of total)
