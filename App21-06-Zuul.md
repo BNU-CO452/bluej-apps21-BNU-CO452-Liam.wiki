@@ -20,7 +20,6 @@ The game prototype must include the following new features:-
 9. Hidden commands that do not appear on the help menu, to enter cheats.
 10. Events can cause the player to take damage.
 
-Students can work in teams of 2 for this application.
 
 ## Zuul Locations (10 Marks)
 ![Zuul Starting Locations](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app216-zuul/map.png)
@@ -94,7 +93,6 @@ These walkthroughs should include*
 10. gas health alert
 
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
 
 1. Extension: could have a leaderboard that displays player name and score.
 2. Improvement: could put items in random places each time the game is played.
