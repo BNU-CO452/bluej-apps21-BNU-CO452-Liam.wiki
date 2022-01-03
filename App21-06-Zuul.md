@@ -39,7 +39,7 @@ The design must be an extension of this basic design which is based on the [Comm
 Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) and is responsible for executing that command.
 
 ![Basic Design](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app216-zuul/uml2.png)
-![Detailed Design]()
+![Detailed Design](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app216-zuul/uml-diagram.png)
 
 ## Black Box Testing (20 marks for 20 Black Box Tests)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
