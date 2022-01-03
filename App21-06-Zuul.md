@@ -79,7 +79,16 @@ These walkthroughs should include*
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 
 ## Programming Issues (20 marks for 10 issues)
-1.
+1. Trying to repeat method every 10 seconds causes problems
+2. can't end game when player dies from gas?
+3. message repeating twice after player has died
+4. line repeats depending on how many commands are entered, after gas mask is equipped
+5. if item description is more than one word, then item is null
+6. stats do not update if changed while taking damage
+7. player can type commands after death
+8. transcript does not change when item is dropped in a room
+9. "You are in at the stairs"
+10. gas health alert
 
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
