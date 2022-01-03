@@ -52,11 +52,11 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 07 | Take valid item | "take torch" from Store Room | Item taken message | As expected | |    
 | 08 | Use item player does not have | "use xxx" from anywhere | don't have item message | As expected | |    
 | 09 | Equip item already equipped | "equip gasmask" from Laboratory | Already equipped message | As expected | |    
-| 10 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 11 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 12 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 13 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 14 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 10 | Try to take ladder | "take ladder" from Roof | item cannot be taken message | As expected | |    
+| 11 | Use item not in room | "use ladder" from Stairs | do not have this item message | As expected | |    
+| 12 | Remove gasmask | "remove gasmask" from Laboratory | item removed message | As expected | |    
+| 13 | Remove gasmask already removed | "remove gasmask" from Laboratory | not equipped message | As expected | |    
+| 14 | Remove item not equipped | "remove xxx" from anywhere | not equipped message | As expected | |    
 | 15 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 | 16 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 | 17 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
