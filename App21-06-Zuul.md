@@ -43,26 +43,26 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | North from Hospital Ward  | "go north" from Hospital Ward | Enter Hallway | As expected | |    
+| 02 | North from Hallway | "go north" from Hallway | Enter Stairs | As expected | |    
+| 03 | East from Hallway | "Go Home" from valley | No exit message | As expected | |    
+| 04 | Go | "go" from anywhere | Go where? message | As expected | |    
+| 05 | East from Stairs | "go east" from stairs | blocked by fire message | As expected | |    
+| 06 | Take item not in room | "take xxx" from anywhere | item not here message | As expected | |    
+| 07 | Take valid item | "take torch" from Store Room | Item taken message | As expected | |    
+| 08 | Use item player does not have | "use xxx" from anywhere | don't have item message | As expected | |    
+| 09 | Equip item already equipped | "equip gasmask" from Laboratory | Already equipped message | As expected | |    
+| 10 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 11 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 12 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 13 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 14 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 15 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 16 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 17 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 18 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 19 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 20 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
