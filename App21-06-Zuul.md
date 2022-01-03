@@ -38,9 +38,8 @@ This can be reversed engineered or created from scratch before coding is complet
 The design must be an extension of this basic design which is based on the [Command Design Pattern](https://refactoring.guru/design-patterns/command).
 Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) and is responsible for executing that command.
 
-![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App21-06%20Classes.jpg)
-
-*The student should include a more detailed Class Diagram *
+![Basic Design](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app216-zuul/uml2.png)
+![Detailed Design]()
 
 ## Black Box Testing (20 marks for 20 Black Box Tests)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
