@@ -5,7 +5,6 @@
 In this game, the player must escape the area before they die. There are various items needed to be picked up, and used to progress through each section. The player has health that can be affected by events in the game. The players score is based on the locations reached, health remaining and if they escaped.
 
 ## User Requirements (10 Marks)
-*The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
 
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
 For this purpose you game should contain a minimum of 8 locations.  
@@ -14,7 +13,12 @@ The game prototype must include the following new features:-
 2. A set of Items that the player can pick up and use (minimum of 4)
 3. A Map object that contains a set of at least 8 interconnected locations
 4. An increased set of recognised commands (minimum of 2 additional commands)
-5. A clear single objective with a way of winning the game, and losing the game.
+5. To win the game the player must escape, and therefore survive.
+6. To lose the game, the player must die.
+7. Specific rooms/ areas have restricted access unless the requirements are met.
+8. Some items can be picked up, but not all.
+9. Hidden commands that do not appear on the help menu, to enter cheats.
+10. Events can cause the player to take damage.
 
 Students can work in teams of 2 for this application.
 
