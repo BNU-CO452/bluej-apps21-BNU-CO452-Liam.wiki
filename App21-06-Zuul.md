@@ -6,9 +6,6 @@ In this game (Gas Escape), the player must escape the area before they die. Ther
 
 ## User Requirements (10 Marks)
 
-You have been tasked with creating a new small version of Zuul to use as proof of concept.  
-For this purpose you game should contain a minimum of 8 locations.  
-The game prototype must include the following new features:-
 1. Add a Player object with status including 3 attributes such as inventory, health, and a score.
 2. A set of Items that the player can pick up and use (minimum of 4)
 3. A Map object that contains a set of at least 8 interconnected locations
