@@ -48,7 +48,7 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 07 | Use item player does not have | "use money" from Laboratory | don't have item message | As expected | | 
 | 08 | Use item not in room | "use ladder" from Laboratory | do not have this item message | As expected | |    
 | 09 | Take item not in room | "take torch" from Laboratory | item not here message | As expected | | 
-| 10 | Show Player Status | "status" from anywhere | status displayed | As expected | |  
+| 10 | Show Player Status | "status" from Laboratory | status displayed | As expected | |  
 | 11 | East from Laboratory | "go east" from Hallway | No exit message | As expected | |    
 | 12 | West from Laboratory | "Go west" from Laboratory | Enter Operating Theatre | As expected | |    
 | 13 | Go | "go" from Operating Theatre | Go where? message | As expected | |    
