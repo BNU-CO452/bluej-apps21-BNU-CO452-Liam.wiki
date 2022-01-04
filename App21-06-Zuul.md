@@ -39,24 +39,28 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 ## Black Box Testing (20 marks for 20 Black Box Tests)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | North from Hospital Ward  | "go north" from Hospital Ward | Enter Hallway | As expected | |    
-| 02 | North from Hallway | "go north" from Hallway | Enter Stairs | As expected | |    
-| 03 | East from Hallway | "Go Home" from Hallway | No exit message | As expected | |    
-| 04 | Go | "go" from Hallway | Go where? message | As expected | |    
-| 05 | East from Stairs | "go east" from stairs | blocked by fire message | As expected | |    
-| 06 | Take item not in room | "take torch" from Hallway | item not here message | As expected | |    
-| 07 | Take valid item | "take torch" from Store Room | Item taken message | As expected | |    
-| 08 | Use item player does not have | "use money" from Store Room | don't have item message | As expected | |    
-| 09 | Equip item already equipped | "equip gasmask" from Laboratory | Already equipped message | As expected | |    
-| 10 | Try to take ladder | "take ladder" from Roof | item cannot be taken message | As expected | |    
-| 11 | Use item not in room | "use ladder" from Stairs | do not have this item message | As expected | |    
-| 12 | Remove gasmask | "remove gasmask" from Laboratory | item removed message | As expected | |    
-| 13 | Remove gasmask already removed | "remove gasmask" from Laboratory | not equipped message | As expected | |    
-| 14 | Remove item not equipped | "remove glasses" from anywhere | not equipped message | As expected | |    
-| 15 | Use medkit | "use medkit" from Operating Theatre | health restored message | As expected | |    
-| 16 | Show Player Status | "status" from anywhere | status displayed | As expected | |    
-| 17 | Use fire extinguisher | "use fire extinguisher" from Stairs | Roof safe message | As expected | |    
-| 18 | Use torch | "use torch" from Alley | Items in area now visible | As expected | |    
+| 01 | East from Hospital Ward  | "go east" from Hospital Ward | Enter Operating Theatre | As expected | |    
+| 02 | Take valid item | "take medkit" from Operating Theatre | Item taken message | As expected | | 
+| 03 | Equip item already equipped | "equip gasmask" from Laboratory | Already equipped message | As expected | | 
+| 04 | Remove gasmask | "remove gasmask" from Laboratory | item removed message | As expected | |    
+| 05 | Remove item already removed | "remove gasmask" from Laboratory | not equipped message | As expected | |     
+| 06 | Use medkit | "use medkit" from Laboratory | health restored message | As expected | | 
+| 07 | Use item player does not have | "use money" from Laboratory | don't have item message | As expected | | 
+| 08 | Use item not in room | "use ladder" from Laboratory | do not have this item message | As expected | |    
+| 09 | Take item not in room | "take torch" from Laboratory | item not here message | As expected | | 
+| 10 | Show Player Status | "status" from anywhere | status displayed | As expected | |  
+| 11 | East from Laboratory | "go east" from Hallway | No exit message | As expected | |    
+| 12 | West from Laboratory | "Go west" from Laboratory | Enter Operating Theatre | As expected | |    
+
+| 13 | Go | "go" from Operating Theatre | Go where? message | As expected | |    
+
+| 14 | Check Map | "check map" from Stairs | show map | As expected | | 
+| 15 | East from Stairs | "go east" from stairs | blocked by fire message | As expected | |    
+| 16 | Use fire extinguisher | "use fire extinguisher" from Stairs | Roof safe message | As expected | |  
+
+| 17 | Try to take ladder | "take ladder" from Roof | item cannot be taken message | As expected | |    
+| 18 | Use torch | "use torch" from Alley | Items in area now visible | As expected | |   
+ 
 | 19 | use key | "use key" from Waiting Room | reception open message | As expected | |    
 | 20 | Incorrect keypad code | "use keypad, xxx" from Waiting Room | Incorrect message | As expected | |    
 ## Game Walkthroughs (Testing 40% of total)
