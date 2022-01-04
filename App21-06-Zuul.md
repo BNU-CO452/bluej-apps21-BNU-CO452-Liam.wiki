@@ -59,6 +59,8 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 18 | Use torch | "use torch" from Alley | Items in area now visible | As expected | |   
 | 19 | use key | "use key" from Waiting Room | reception open message | As expected | |    
 | 20 | Incorrect keypad code | "use keypad, xxx" from Waiting Room | Incorrect message | As expected | ANSI characters appear in blue j but not visual code |    
+
+[Tests 1 to 20.txt]() 
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
