@@ -27,14 +27,9 @@ The game prototype must include the following new features:-
 ## Software Design (20 Marks)
 
 ### UML Use Case Diagram (20 Marks for 10 use cases)
-*The student should add a use case diagram summarising the functionality of the game.  
-This can be reversed engineered or created from scratch before coding is completed.* 
-
-![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+![Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-BNU-CO453-Liam/blob/master/app216-zuul/use-case-diagram.png)  
 
 ### UML Class Diagram (20 marks for 10 classes)
-*The student should replace this class diagram with a full class diagram of their completed game showing attributes and methods* 
-
 The design must be an extension of this basic design which is based on the [Command Design Pattern](https://refactoring.guru/design-patterns/command).
 Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) and is responsible for executing that command.
 
