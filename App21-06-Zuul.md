@@ -51,16 +51,12 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 10 | Show Player Status | "status" from anywhere | status displayed | As expected | |  
 | 11 | East from Laboratory | "go east" from Hallway | No exit message | As expected | |    
 | 12 | West from Laboratory | "Go west" from Laboratory | Enter Operating Theatre | As expected | |    
-
 | 13 | Go | "go" from Operating Theatre | Go where? message | As expected | |    
-
 | 14 | Check Map | "check map" from Stairs | show map | As expected | | 
 | 15 | East from Stairs | "go east" from stairs | blocked by fire message | As expected | |    
 | 16 | Use fire extinguisher | "use fire extinguisher" from Stairs | Roof safe message | As expected | |  
-
 | 17 | Try to take ladder | "take ladder" from Roof | item cannot be taken message | As expected | |    
 | 18 | Use torch | "use torch" from Alley | Items in area now visible | As expected | |   
- 
 | 19 | use key | "use key" from Waiting Room | reception open message | As expected | |    
 | 20 | Incorrect keypad code | "use keypad, xxx" from Waiting Room | Incorrect message | As expected | |    
 ## Game Walkthroughs (Testing 40% of total)
