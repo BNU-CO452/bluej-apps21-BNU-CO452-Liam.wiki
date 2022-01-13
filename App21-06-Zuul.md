@@ -63,6 +63,8 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
 These walkthroughs should include*
 
+[Game Demo](https://youtu.be/7rJI2CTJ-Yg)
+
 1. Going into each of the rooms
 2. Winning the game
 3. Loosing the game
